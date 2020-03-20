@@ -1,4 +1,4 @@
-# ISIS Motion Control
+# Wiki Information
 
 - [Editing the Wiki](Editing-the-Wiki)
 
