@@ -46,3 +46,5 @@ git push origin
 The newly created application repository will have the `vendor_branch` as it's default branch. Change this to master by:
 1. Select the application repository on the [ISIS Motion Control organisation](https://github.com/ISIS-Motion-Control) page
 1. Click `Settings->Branches` and select `master` as the default branch
+
+This is done so that application development will branch from the master branch, and vendor is used to keep external code (in this case the TwinCAT base code) up to date.
