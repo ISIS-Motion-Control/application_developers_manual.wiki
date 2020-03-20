@@ -7,7 +7,7 @@ Updating an application to the latest base code can be done by:
 git checkout vendor_branch
 git pull vendor
 ```
-1. Merge the vendor branch into master
+2. Merge the vendor branch into master
 ```
 git checkout master
 git merge vendor_branch
