@@ -5,7 +5,7 @@ This section details the development and maintenance of application repositories
 
 # Creating a new application repository
 
-Each application requires a repository. The following steps will create a repository using the latest TwinCAT base code with a vendor branch (used to maintain base code versions) and an application specific master branch (used to branch off for development).
+Each application requires a repository. The following steps will create a repository using the latest TwinCAT base code with a vendor branch (used to maintain base code versions) and an application specific master branch (used to branch off for application development).
 
 ### Create a bare repository
 
