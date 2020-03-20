@@ -5,7 +5,7 @@ This section details the development and maintenance of application repositories
 
 # Creating a new application repository
 
-Each application requires a repository. The following steps will create a repository using the latest TwinCAT base code with a vendor branch (used to maintain base code versions) and an application specific master branch (used to brach off for development).
+Each application requires a repository. The following steps will create a repository using the latest TwinCAT base code with a vendor branch (used to maintain base code versions) and an application specific master branch (used to branch off for development).
 
 ### Create a bare repository
 
@@ -31,7 +31,7 @@ git init
 git remote add vendor https://<USER NAME>@bitbucket.org/europeanspallationsource/tc_generic_structure.git
 git fetch vendor
 ```
-1. Push the latest code to the application repository uder a vendor branch
+1. Push the latest code to the application repository under a vendor branch
 ```
 git checkout -b vendor_branch vendor/master
 git remote add origin  https://github.com/ISIS-Motion-Control/<Application name>.git
